@@ -10,7 +10,7 @@ dotenv.config();
 const app = express();
 app.use(express.json());
 
-const PORT = 3000;
+const PORT = Number(process.env.PORT) || 3000;  // const PORT = 3000;
 
 // Lazy initialization of Gemini Client
 let aiInstance: GoogleGenAI | null = null;
@@ -612,3 +612,24 @@ async function start() {
 start().catch((err) => {
   console.error("Failed to start server:", err);
 });
+// //server code//
+// import express from "express";
+
+// const app = express();
+
+// app.use(express.json());
+
+// app.get("/", (req, res) => {
+//   res.send("GrowthRadar running");
+// });
+
+// app.post("/send-email", async (req, res) => {
+//   res.json({ success: true });
+// });
+
+// // IMPORTANT: PORT FIX
+// const PORT = Number(process.env.PORT) || 3000;
+
+// app.listen(PORT, "0.0.0.0", () => {
+//   console.log("Server running on", PORT);
+// });
