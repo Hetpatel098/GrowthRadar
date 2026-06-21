@@ -1,0 +1,6 @@
+{
+  "name": "GrowthRadar",
+  "description": "AI-powered startup intelligence engine for indie hackers, builders, and founders to find leads, validate SaaS ideas, and discover market gaps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
